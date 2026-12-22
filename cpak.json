@@ -4,7 +4,7 @@
   "name": "FontForge",
   "description": "Create and edit outline and bitmap fonts.",
   "version": "20230101",
-  "image": "ghcr.io/containerpak/fontforge@sha256:6171c6fa5f5b40fd6d34ebdb676d4999593b6ab7b7ab666647d03841cc17e6b4",
+  "image": "ghcr.io/containerpak/fontforge@sha256:52de4dab98aa80d60de894ab8cf24320cb466c470ad423cf2b200985b849952e",
   "binaries": [
     "/usr/bin/fontforge",
     "/usr/bin/fontimage",
